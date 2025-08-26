@@ -64,6 +64,17 @@ Visit `http://localhost:3000` for the SOC interface and `http://localhost:8000/d
 | **User Management** | Role-based access control (Admin/Analyst/Viewer) | ✅ Active |
 | **Documentation** | Comprehensive guides and API docs | ✅ Active |
 
+## 🔍 Detection Engines Status
+
+**Currently under development** - The detection engines are being refined to eliminate false positives and expand coverage. Once optimization is complete, they will be released in a separate open-source repository where users can:
+
+- Clone individual detection engines for ABLUSO
+- Integrate engines with other SOC platforms
+- Contribute custom detection rules
+- Access a growing library of threat detection algorithms
+
+This modular approach ensures compatibility across different security tools while maintaining high detection accuracy.
+
 ## 🤝 Contributing
 
 **We need your help!** ABLUSO is an open-source project that thrives on community contributions.
